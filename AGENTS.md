@@ -6,6 +6,8 @@ This file provides guidance to AI coding agents when working with code in this r
 
 All pnpm/npm commands MUST run inside DevContainer. Never run pnpm or npm directly on the host.
 
+Each worktree has its own DevContainer. In a new worktree, run `devcontainer up --workspace-folder .` once before the other commands.
+
 ```bash
 # Install dependencies
 devcontainer exec --workspace-folder . pnpm install --frozen-lockfile
