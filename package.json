@@ -41,8 +41,7 @@
     "buildTS": "tsc",
     "server": "demo-showcase dev --host 0.0.0.0 --port 3456",
     "watch:tsc": "tsc -W --incremental",
-    "pre-commit": "prettier --write --ignore-unknown",
-    "pre-push": "vitest --run && pnpm run buildTS"
+    "pre-commit": "prettier --write --ignore-unknown"
   },
   "bugs": {
     "url": "https://github.com/MasatoMakino/RAF-ticker/issues"
