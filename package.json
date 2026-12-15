@@ -29,8 +29,8 @@
     "jsdom": "^31.0.0",
     "prettier": "^3.3.3",
     "typescript": "^7.0.2",
-    "vite": "8.3.5",
-    "vitest": "5.0.5"
+    "vite": "8.4.1",
+    "vitest": "5.1.2"
   },
   "scripts": {
     "test": "vitest",
