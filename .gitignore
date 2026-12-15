@@ -9,3 +9,16 @@ esm
 lib
 .op
 .pnpm-store/
+
+# AI agent harness files
+**/.claude/**/*.local.*
+CLAUDE.local.md
+**/.devin/**/*.local.*
+AGENTS.local.md
+**/.qwen/**/*.local.*
+AGENTS.override.md
+.env
+**/.crush/logs/
+.aider.chat.history.md
+.aider.input.history
+.aider.llm.history
