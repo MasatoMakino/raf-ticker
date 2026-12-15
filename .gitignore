@@ -8,7 +8,7 @@ docs
 esm
 lib
 .op
-.pnpm-store/
+.claude/worktrees/
 
 # AI agent harness files
 **/.claude/**/*.local.*
