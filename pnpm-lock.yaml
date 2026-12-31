@@ -587,8 +587,8 @@ packages:
     engines: {node: ^8.16.0 || ^10.6.0 || >=11.0.0}
     os: [darwin]
 
-  glob@14.0.8:
-    resolution: {integrity: sha512-w68coPgTFGTQL94gtdcEn5pStLRCySYfa4ixIAjvGPBt5mAsLGc4idY61sWUiy8SO3EfZ10UPzAgcnSikzYh7g==}
+  glob@14.0.9:
+    resolution: {integrity: sha512-b/6Wnp44YaDWEjgsUduPeOq2X/1/ZvhRpSOwKI5+QpCtLKGpCydMXuQDcmiqFOVosTOoI+g7vXwZrmpz9bU9Lw==}
     engines: {node: 18 || 20 || >=22}
 
   html-encoding-sniffer@7.0.0:
@@ -975,7 +975,7 @@ snapshots:
   '@masatomakino/demo-showcase@0.1.4':
     dependencies:
       commander: 15.1.0
-      glob: 14.0.8
+      glob: 14.0.9
       mrmime: 2.0.1
       vite: 8.4.2
       vite-plugin-full-reload: 1.2.0
@@ -1209,7 +1209,7 @@ snapshots:
   fsevents@2.3.3:
     optional: true
 
-  glob@14.0.8:
+  glob@14.0.9:
     dependencies:
       minimatch: 11.0.11
       minipass: 7.1.3
